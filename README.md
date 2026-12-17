@@ -1,15 +1,15 @@
-<img width="100%" src="art/refraction.png" alt="Leu3ery · Claude Code, Codex, Antigravity">
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/refraction.png"><source media="(prefers-color-scheme: light)" srcset="art/paper/refraction.png"><img width="100%" src="art/refraction.png" alt="Leu3ery · Claude Code, Codex, Antigravity"></picture>
 <p align="center">
-<a href="https://openfrontshowcase.leuzery.online/"><img width="32%" src="art/cvOpenFront.png" alt="OpenFront Neural Nation"></a>
-<a href="https://construction.leuzery.online/"><img width="32%" src="art/cvokwood.png" alt="okwood – Construction copilot"></a>
-<a href="https://github.com/Leu3ery/WebDissect"><img width="32%" src="art/cvWebDissect.png" alt="WebDissect – Web analysis"></a>
+<a href="https://openfrontshowcase.leuzery.online/"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cvOpenFront.png"><source media="(prefers-color-scheme: light)" srcset="art/paper/cvOpenFront.png"><img width="32%" src="art/cvOpenFront.png" alt="OpenFront Neural Nation"></picture></a>
+<a href="https://construction.leuzery.online/"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cvokwood.png"><source media="(prefers-color-scheme: light)" srcset="art/paper/cvokwood.png"><img width="32%" src="art/cvokwood.png" alt="okwood – Construction copilot"></picture></a>
+<a href="https://github.com/Leu3ery/WebDissect"><picture><source media="(prefers-color-scheme: dark)" srcset="art/cvWebDissect.png"><source media="(prefers-color-scheme: light)" srcset="art/paper/cvWebDissect.png"><img width="32%" src="art/cvWebDissect.png" alt="WebDissect – Web analysis"></picture></a>
 </p>
 
 <p><a href="https://openfrontshowcase.leuzery.online/">OpenFront Neural Nation</a> · I trained a 587,000-parameter neural network to play OpenFront using imitation learning, PPO and self-play. It runs in real time in your browser on the CPU.</p>
 <p><a href="https://construction.leuzery.online/">okwood</a> · A teammate and I built this AI copilot for construction crews at the 2026 HOIV Hackathon. It compares Telegram messages, emails and plans to flag conflicts before work starts.</p>
 <p><a href="https://github.com/Leu3ery/WebDissect">WebDissect</a> · We built this website analysis tool as a school project at HTL St. Pölten. I developed the Angular interface for exploring DNS records, TLS certificates and HTTP requests from HAR files.</p>
 <h3>Competition results · 2026</h3>
-<img width="100%" src="art/awards.png" alt="Cloudflight Coding Contest in Vienna — 1st in Data/AI (5th worldwide), 2nd in Classic. ECER Botball — 2nd. Austria Cyber Security Challenge Junior — 3rd.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/awards.png"><source media="(prefers-color-scheme: light)" srcset="art/paper/awards.png"><img width="100%" src="art/awards.png" alt="Cloudflight Coding Contest in Vienna — 1st in Data/AI (5th worldwide), 2nd in Classic. ECER Botball — 2nd. Austria Cyber Security Challenge Junior — 3rd."></picture>
 <h3>Research</h3>
 <p><a href="https://ecer.eraa.at/archive/ecer-2026/papers/When_Do_Multi-Agent_LLM_Systems_Outperform_Single-Agent_Approaches_An_Empirical_Comparison_Across_Different_Task_Types.pdf">When Do Multi-Agent LLM Systems Outperform Single-Agent Approaches? An Empirical Comparison Across Different Task Types</a> · ECER 2026</p>
 <p>In our <a href="https://github.com/Leu3ery/AgentBenchmark">AgentBenchmark</a> experiment, one agent scored higher and finished faster on average across all six tasks.</p>
